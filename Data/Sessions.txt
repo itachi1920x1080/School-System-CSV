@@ -1,0 +1,13 @@
+{
+    "1": {
+        "class_id": 1,
+        "class_code": "M1",
+        "shift": "Morning",
+        "subject_id": 1,
+        "subject_name": "CA",
+        "day": "Monday",
+        "session_num": 1,
+        "time": "07:30 AM - 09:00 AM",
+        "duration": 90
+    }
+}

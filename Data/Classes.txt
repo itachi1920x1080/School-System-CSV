@@ -1,0 +1,164 @@
+{
+    "1": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M1"
+    },
+    "2": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M2"
+    },
+    "3": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M3"
+    },
+    "4": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M4"
+    },
+    "5": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M5"
+    },
+    "6": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M6"
+    },
+    "7": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M7"
+    },
+    "8": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M8"
+    },
+    "9": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "M9"
+    },
+    "10": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A1"
+    },
+    "11": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A2"
+    },
+    "12": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A3"
+    },
+    "13": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A4"
+    },
+    "14": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A5"
+    },
+    "15": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A6"
+    },
+    "16": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A7"
+    },
+    "17": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A8"
+    },
+    "18": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "A9"
+    },
+    "19": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E1"
+    },
+    "20": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E2"
+    },
+    "21": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E3"
+    },
+    "22": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E4"
+    },
+    "23": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E5"
+    },
+    "24": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E6"
+    },
+    "25": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E7"
+    },
+    "26": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E8"
+    },
+    "27": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "class_name": "E9"
+    }
+}

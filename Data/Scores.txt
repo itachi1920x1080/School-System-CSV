@@ -1,0 +1,10 @@
+{
+    "score_1_1_Quiz": {
+        "student_id": "1",
+        "student_name": "SS",
+        "subject_id": "1",
+        "subject_name": "CA",
+        "type": "Quiz",
+        "value": 100.0
+    }
+}

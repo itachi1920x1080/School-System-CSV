@@ -1,0 +1,9 @@
+{
+    "3": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "student_name": "DD",
+        "gender": "Female "
+    }
+}

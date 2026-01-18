@@ -1,0 +1,10 @@
+{
+    "1": {
+        "school_id": 1,
+        "dep_id": 1,
+        "major_id": 1,
+        "subject_name": "CA",
+        "year": 1,
+        "year_name": "First Year"
+    }
+}
